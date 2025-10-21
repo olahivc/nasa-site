@@ -1,0 +1,114 @@
+.top {
+  margin: 0;                  /* removes default margin around h3 */
+  padding: 10px 0;            /* optional – keeps spacing inside */
+  text-align: center;
+  background-color: #0b3d91;
+  color: white;
+  background-color: rgba(11, 61, 145, 0.85)
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWM4NmRibTl0bnFycXVrMWFlMmQ1N3cybHBwcGQ4azFjOGRzNGJqcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/djLNrYxkt6a9EA5YVi/200.webp");
+  background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+ background-attachment: fixed;
+ font-family: Arial, Helvetica, sans-serif;
+ }
+
+ .logo {
+  margin-top: 0;              /* ensures no gap above */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+background-color:  rgba(0, 0, 0, 0.5);
+}
+
+
+
+/* Optional: make input look neat */
+.logo input[type="search"] {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Reduce image size if too large */
+.logo img {
+  width: 90px;    /* adjust to your liking */
+  height: auto;
+}
+
+/* Make the h2s sit in a row */
+.nav-links {
+  display: flex;
+  gap: 20px;      /* space between the h2s */
+color: white;
+}
+
+.nav-links h2 {
+  font-size: 18px;
+}
+
+.search-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+.main1 {
+  #oo1 {
+  font-size: 50px;
+  color: white;
+
+}
+margin-top: 150px;
+margin-left: 50px;
+}
+
+ .k {
+    border: 2px solid #d83933;
+    border-radius: 5px;
+    width: fit-content;
+    padding: 5px 20px;
+    background-color: #e42a24;
+    color: #fff;
+  }
+
+  .k:hover{
+   background-color: rgba(189, 38, 38, 0.904);
+  cursor: pointer;         
+}
+
+
+.info {
+  width: 600px;   /* control line length — adjust until it wraps into ~3 lines */
+  line-height: 1.5; /* makes the lines nicely spaced */
+  color: white;
+  margin-top: 0px;
+}
+
+.bottom {
+  display: flex;
+  justify-content: flex-start;
+  align-items: end;
+  margin-top: 100px;
+  color: white;
+  gap: 90px;
+}
+
+.un1 {
+  border-top: 2px solid white;
+ width: 300px;
+}
+
+
+
